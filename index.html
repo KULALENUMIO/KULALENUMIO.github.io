@@ -79,7 +79,7 @@
   <tr><td><a href="#p-surfaces">SMC-AD Surfaces</a></td><td>パーツごとに材質（金属・ゴム・木など）を付ける。SMC-AD の追加分</td><td>Blender</td><td class="v">0.4.0（α）</td><td><a href="https://github.com/KULALENUMIO/SMC-AD">SMC-AD</a></td></tr>
   <tr><td><a href="#p-importer">SMC-AD Importer for Unity</a></td><td>SMC-AD で書き出したモデルを、SM の見た目のまま Unity に取り込む</td><td>Unity 6000.3＋HDRP</td><td class="v">0.5.0（α）</td><td><a href="https://github.com/KULALENUMIO/SMC-AD">SMC-AD</a></td></tr>
   <tr><td><a href="#p-details">SMC-DETAILS for Unity</a></td><td>汚し・傷・錆・デカール・装備（チェーン、カモネット、布）（試作）</td><td>Unity 6000.3＋HDRP</td><td class="v">0.4.0（試作）</td><td><a href="https://github.com/KULALENUMIO/SMC-AD">SMC-AD</a></td></tr>
-  <tr><td><a href="#p-tank">SMC-AD Tank Rigging for Unity</a></td><td>取り込んだ戦車を、WASD とマウスで操縦できるようにする</td><td>Unity 6000.3＋HDRP</td><td class="v">0.10.0（α）</td><td><a href="https://github.com/KULALENUMIO/SMC-AD-TankRigging">SMC-AD-TankRigging</a></td></tr>
+  <tr><td><a href="#p-tank">SMC-AD Tank Rigging for Unity</a></td><td>取り込んだ戦車を、WASD とマウスで操縦できるようにする</td><td>Unity 6000.3＋HDRP</td><td class="v">0.11.0（α・プレビュー）</td><td><a href="https://github.com/KULALENUMIO/SMC-AD-TankRigging">SMC-AD-TankRigging</a></td></tr>
   <tr><td><a href="#p-bplib">Blueprint Lib</a></td><td>ブループリントをフォルダ・タグで整理して、リフトのように設置する MOD</td><td>Scrap Mechanic（クリエイティブ）</td><td class="v">1.0.1</td><td><a href="https://github.com/KULALENUMIO/BlueprintLib">BlueprintLib</a>・Workshop</td></tr>
   <tr><td><a href="#p-sprocket">Sprocket Arcade Battle MOD</a></td><td>Sprocket の戦車戦を、War Thunder 風のアーケードにする MOD</td><td>Sprocket＋BepInEx 6</td><td class="v">1.12.0</td><td><a href="https://github.com/KULALENUMIO/SPROCKET-ARCADE-BATTLE-MOD">SPROCKET-…-MOD</a></td></tr>
 </table>
@@ -185,7 +185,7 @@
 
 <!-- Tank -->
 <div class="win" id="p-tank">
-  <div class="bar">SMC-AD Tank Rigging for Unity <span class="ver">― com.smcad.tankrig 0.10.0-alpha（2026/12/02）</span></div>
+  <div class="bar">SMC-AD Tank Rigging for Unity <span class="ver">― com.smcad.tankrig 0.11.0-alpha プレビュー版（2026/12/07）</span></div>
   <div class="body">
     <p>Unity に取り込んだ戦車を、<b>WASD とマウスで操縦できる戦車</b>にします。組み立てウィンドウで車体・砲塔・砲身を選び、履帯を置いて、ワンクリックで組み立てます。</p>
     <ul>
@@ -193,14 +193,16 @@
       <li>War Thunder 風のカメラと操作、主砲・機銃・副砲塔。弾は初速・空気抵抗・重力で本当に飛び、射撃統制つき</li>
       <li>照準器 3 種類（光学、疑似サーマル、全周ゴーグル）、レーザー測距、弾種の選択</li>
       <li>発砲炎・主砲の爆風・排気・土煙、曳光弾・飛んでいる砲弾・着弾と爆発などのエフェクト、ターレットリングと疑似内装</li>
+      <li>撃破の演出（4 段階、燃える車体・砲塔が飛ぶ）、命中の火花と煙</li>
+      <li>撮影（Timeline で戦車の映像を撮って連番・MP4 に書き出す）、組み立てた戦車の保存・書き出し・読み込み（.smctank）</li>
     </ul>
     <p><b>必要なもの:</b> Unity 6000.3 以降＋HDRP 17.3 以降、Input System（自動で入ります）、Importer で取り込んだ戦車</p>
     <p><b>入れ方:</b> Package Manager の「＋ ＞ Add package from git URL…」に次を入力します（Git LFS が必要です。ない場合は下の tgz を tarball で）。</p>
-    <pre>https://github.com/KULALENUMIO/SMC-AD-TankRigging.git?path=/com.smcad.tankrig#v0.10.0-alpha</pre>
+    <pre>https://github.com/KULALENUMIO/SMC-AD-TankRigging.git?path=/com.smcad.tankrig#v0.11.0-alpha</pre>
     <p><code>Tools ＞ SMC-AD ＞ 戦車（Tank Rigging） ＞ 戦車組み立てウィンドウ</code> から使います。<b>先にプロジェクトのバックアップを取ってください。</b></p>
     <p>
-      <a class="btn" href="https://github.com/KULALENUMIO/SMC-AD-TankRigging/releases/download/v0.10.0-alpha/com.smcad.tankrig-0.10.0-alpha.tgz">▼ tgz（45 MB）</a>
-      <a class="btn" href="https://github.com/KULALENUMIO/SMC-AD-TankRigging/releases/tag/v0.10.0-alpha">リリースのページ</a>
+      <a class="btn" href="https://github.com/KULALENUMIO/SMC-AD-TankRigging/releases/download/v0.11.0-alpha/com.smcad.tankrig-0.11.0-alpha.tgz">▼ tgz（62 MB）</a>
+      <a class="btn" href="https://github.com/KULALENUMIO/SMC-AD-TankRigging/releases/tag/v0.11.0-alpha">リリースのページ</a>
       <a class="btn" href="https://github.com/KULALENUMIO/SMC-AD-TankRigging">リポジトリ</a>
     </p>
   </div>
@@ -281,7 +283,8 @@
 <div class="tbl">
 <table>
   <tr><th>日付</th><th>内容</th></tr>
-  <tr><td class="v">2026/12/02</td><td>Tank Rigging v0.10.0-alpha。弾が本当に飛ぶように、曳光弾・砲弾・着弾と爆発のエフェクト、煙の見え方を改良 <span class="new">NEW!</span></td></tr>
+  <tr><td class="v">2026/12/07</td><td>Tank Rigging v0.11.0-alpha（プレビュー版）。撃破の演出、戦車への命中、撮影（シネマティクス）、戦車の保存・書き出し・読み込み、5 輪の転輪 <span class="new">NEW!</span></td></tr>
+  <tr><td class="v">2026/12/02</td><td>Tank Rigging v0.10.0-alpha。弾が本当に飛ぶように、曳光弾・砲弾・着弾と爆発のエフェクト、煙の見え方を改良</td></tr>
   <tr><td class="v">2026/11/25</td><td>このページを作りました</td></tr>
   <tr><td class="v">2026/11/24</td><td>SMC-AD v0.7.0-alpha、Tank Rigging v0.9.0-alpha。Unity 側を HDRP 専用に、名前を整理、SMC-DETAILS を初めて同梱</td></tr>
   <tr><td class="v">2026/11/19</td><td>Sprocket Arcade Battle MOD v1.12.0</td></tr>
